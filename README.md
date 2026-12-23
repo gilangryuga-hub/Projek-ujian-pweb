@@ -4,7 +4,7 @@ npm install
 npm run dev
 ```
 
-Lalu buka alamat yang muncul di terminal (biasanya http://localhost:5173).
+Lalu buka alamat yang muncul di terminal http://localhost:5173
 
 ## Build
 ```bash
